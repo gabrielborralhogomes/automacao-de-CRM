@@ -43,7 +43,7 @@ Gmail Trigger (polling 1 min)
 ## 👤 Autor
 
 **Gabriel Paulino**
-- GitHub: [@gabrielborralhogomes](https://github.com/gabrielborralhogomes98)
+- GitHub: [@gabrielborralhogomes](https://github.com/gabrielborralhogomes)
 - LinkedIn: [gabrielborralho](https://www.linkedin.com/in/gabrielborralho)
 - E-mail: gabrielborralho98@gmail.com
 
